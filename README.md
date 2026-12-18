@@ -1,0 +1,1 @@
+# StrukturDiskret.github.io
